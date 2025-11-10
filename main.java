@@ -11,4 +11,4 @@ class Login {
         // Simple authentication logic (for demonstration purposes)
         return "user".equals(username) && "pass".equals(password);
     }
-} 
+}
