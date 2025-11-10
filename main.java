@@ -4,3 +4,11 @@ public class Main {
         System.out.println("Hello, World!");
     }
 }
+
+//login feature
+class Login {   
+    public boolean authenticate(String username, String password) {
+        // Simple authentication logic (for demonstration purposes)
+        return "user".equals(username) && "pass".equals(password);
+    }
+} 
